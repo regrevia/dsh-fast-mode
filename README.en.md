@@ -39,7 +39,7 @@ Standard tier — Concise output, the three deliberation switches, the opening f
 ## Install
 
 ```bash
-dsh plugin install dsh-fast-mode
+dsh plugin --profile web add dsh-fast-mode
 ```
 
 Click the bolt in a conversation. Right-click it for the panel — five rows, two tiers, each affecting that conversation only.

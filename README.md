@@ -39,7 +39,7 @@
 ## 怎么装
 
 ```bash
-dsh plugin install dsh-fast-mode
+dsh plugin --profile web add dsh-fast-mode
 ```
 
 装完在会话里点闪电。右键闪电打开面板，**只影响当前会话**。
