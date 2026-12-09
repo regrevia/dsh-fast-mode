@@ -39,6 +39,7 @@
 ## 怎么装
 
 ```bash
+dsh plugin --profile desktop add dsh-fast-mode
 dsh plugin --profile web add dsh-fast-mode
 ```
 

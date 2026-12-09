@@ -39,6 +39,7 @@ Standard tier — Concise output, the three deliberation switches, the opening f
 ## Install
 
 ```bash
+dsh plugin --profile desktop add dsh-fast-mode
 dsh plugin --profile web add dsh-fast-mode
 ```
 
