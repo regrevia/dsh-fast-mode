@@ -90,6 +90,16 @@ dsh plugin --profile web add dsh-fast-mode
 
 方法与结论边界见 [docs/AUDIT.md](docs/AUDIT.md)，清单怎么写见 [audit/tasks.example.jsonl](audit/tasks.example.jsonl)，agent 操作手册见 [skills/fast-mode-audit/SKILL.md](skills/fast-mode-audit/SKILL.md)。
 
+## 同一作者的其它插件
+
+这里发布的其它 DSH 插件与各自的安装行：<https://regrevia.com/plugins/>
+
+想把看得见和能动手的一整套一次装齐，一条命令带四个（`envoy-dsh`、`oxrail-dsh`、`dsh-unlag`、`dsh-inner-browser-use`）：
+
+```bash
+dsh plugin --profile desktop add dsh-regrevia
+```
+
 ## 许可
 
 MIT。参考手册见 [docs/REFERENCE.md](docs/REFERENCE.md)，逐版改动见 [CHANGELOG.md](CHANGELOG.md)。
