@@ -90,6 +90,10 @@ dsh plugin --profile web add dsh-fast-mode
 
 方法与结论边界见 [docs/AUDIT.md](docs/AUDIT.md)，清单怎么写见 [audit/tasks.example.jsonl](audit/tasks.example.jsonl)，agent 操作手册见 [skills/fast-mode-audit/SKILL.md](skills/fast-mode-audit/SKILL.md)。
 
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
 ## 同一作者的其它插件
 
 这里发布的其它 DSH 插件与各自的安装行：<https://regrevia.com/plugins/>
